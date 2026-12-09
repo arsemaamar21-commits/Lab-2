@@ -15,7 +15,9 @@ public class Useraccount extends AppCompatActivity {
     TextView txtUsername;
     TextView txtPhone;
 
-    Button btnLogout;
+    Button btnLogout ;
+    Button btnback;
+
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -30,6 +32,7 @@ public class Useraccount extends AppCompatActivity {
         txtPhone = findViewById(R.id.txtPhone);
 
         btnLogout = findViewById(R.id.btnLogout);
+        btnback = findViewById(R.id.btnback);
 
         // Receive information from LoginActivity
         Intent intent = getIntent();
@@ -58,6 +61,12 @@ public class Useraccount extends AppCompatActivity {
         txtUsername.setText("Username: " + username);
 
         txtPhone.setText("Phone Number: " + phone);
+        //back
+        btnback.setOnClickListener(v -> {
+            Intent intent1 = new Intent(Useraccount.this, loginactivity.class);
+            startActivity(intent1);
+            finish();
+        });
 
         // Logout
         btnLogout.setOnClickListener(v -> {
@@ -71,6 +80,7 @@ public class Useraccount extends AppCompatActivity {
                     Intent.FLAG_ACTIVITY_CLEAR_TOP |
                             Intent.FLAG_ACTIVITY_SINGLE_TOP
             );
+
 
             startActivity(logoutIntent);
 

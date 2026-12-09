@@ -71,6 +71,13 @@
             android:text="Logout"
             android:textSize="18sp"
             android:layout_marginTop="30dp" />
+        <Button
+            android:id="@+id/btnback"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="back"
+            android:textSize="18sp"
+            android:layout_marginTop="30dp" />
 
     </LinearLayout>
 
